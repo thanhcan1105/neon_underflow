@@ -68,8 +68,6 @@ class _HomeScreenState extends State<HomeScreen> {
   );
 
   Widget _buildMap(BuildContext context) {
-    final available = _progress.releasedSectorCount;
-    final cleared = _progress.clearedCount.clamp(0, available).toInt();
     return Center(
       child: ConstrainedBox(
         constraints: const BoxConstraints(maxWidth: 520),
@@ -88,19 +86,6 @@ class _HomeScreenState extends State<HomeScreen> {
                       fontWeight: FontWeight.w900,
                       letterSpacing: -1.2,
                     ),
-                  ),
-                  const SizedBox(height: 8),
-                  Text(
-                    '$cleared / $available sectors cleared',
-                    style: const TextStyle(color: muted),
-                  ),
-                  const SizedBox(height: 8),
-                  LinearProgressIndicator(
-                    value: cleared / available,
-                    color: mint,
-                    backgroundColor: line,
-                    minHeight: 4,
-                    borderRadius: BorderRadius.circular(4),
                   ),
                 ],
               ),

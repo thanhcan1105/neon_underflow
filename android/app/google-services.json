@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "567785294260",
+    "project_id": "neon-underflow",
+    "storage_bucket": "neon-underflow.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:567785294260:android:1c91ee5879e3268c74cae1",
+        "android_client_info": {
+          "package_name": "com.neonunderflow.neon_underflow"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDftdjXudZRSqXwQ_L0vSSkbLtcC-HWfpY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

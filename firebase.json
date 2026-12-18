@@ -1,0 +1,22 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "neon-underflow",
+          "appId": "1:567785294260:android:1c91ee5879e3268c74cae1",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "neon-underflow",
+          "configurations": {
+            "android": "1:567785294260:android:1c91ee5879e3268c74cae1",
+            "ios": "1:567785294260:ios:26ad2924479c2f5f74cae1"
+          }
+        }
+      }
+    }
+  }
+}

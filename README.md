@@ -16,7 +16,7 @@ flutter run
 flutter build apk --release
 ```
 
-The APK produced with the default signing settings is for local testing. Configure the project with the developer account's upload key before building an Android App Bundle for Google Play. Build iOS on macOS with Xcode and the publishing account's signing configuration.
+For a Google Play release, create an upload keystore, copy `android/key.properties.example` to `android/key.properties`, and fill in the local keystore values. The real `key.properties` and `.jks` files are ignored by Git. Then build with `flutter build appbundle --release`. The Play Console can manage the app-signing key while this upload key signs the bundle. Build iOS on macOS with Xcode and the publishing account's signing configuration.
 
 See [Store-Listing.md](Store-Listing.md) for the store listing and pricing proposal.
 

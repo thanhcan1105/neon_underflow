@@ -2,15 +2,15 @@
 
 **Short description**
 
-Recover the cells and escape a flooding station in 100 turn-based puzzles.
+Recover the cells and escape a flooding station in 50 available turn-based puzzles.
 
 **Full description**
 
 Every few moves, water claims another tile. Recover every power cell, unlock the exit, and escape before the station floods.
 
-Plan your route through 100 sectors. Blue warning marks show where the water will spread next. Swipe or tap to move, undo a bad turn, or replay a sector to beat your best route.
+Plan your route through 50 available sectors. Blue warning marks show where the water will spread next. Swipe or tap to move, undo a bad turn, or replay a sector to beat your best route. More sectors are already included and can be opened later.
 
-- 100 turn-based sectors, from Intake to Ascent Terminal
+- 50 sectors available at launch, with 50 more to open later
 - Swipe, tap, or use on-screen direction buttons
 - Local progress and per-sector records
 - Offline play with optional vibration
